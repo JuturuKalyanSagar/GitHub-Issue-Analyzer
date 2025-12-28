@@ -1,0 +1,5 @@
+{
+  "name": "GitHub Issue Analyst",
+  "description": "A serverless dashboard that fetches GitHub issues, caches them locally, and uses Gemini 2.5 Flash to analyze trends and themes.",
+  "requestFramePermissions": []
+}
